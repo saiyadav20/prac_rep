@@ -1,0 +1,20 @@
+<html>
+	<head>
+		<title>
+			registration form
+		</title>
+	</head>
+	<body>
+		<form>
+			username:<input type="text"><br>
+			email:<input type="text"><br>
+			password:<input type="umber"><br>
+			<button> submit
+			</button>
+			<button>
+				cancel
+			</button>
+		</form>
+
+		</body>
+</html>
